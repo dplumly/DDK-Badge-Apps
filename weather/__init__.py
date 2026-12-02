@@ -7,8 +7,8 @@ os.chdir(APP_DIR)
 sys.path.insert(0, APP_DIR)
 
 NODE_IP  = "192.168.0.98"
-SSID     = "BuzzAxeRampage"
-PASSWORD = "The2dude"
+SSID     = ""
+PASSWORD = ""
 
 badge.mode(LORES)
 SCREEN_W, SCREEN_H = 40, 26
